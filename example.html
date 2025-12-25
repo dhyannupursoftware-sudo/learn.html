@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+    }
+
+    header .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+    header nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+      background: #fff;
+    }
+
+    .hero img {
+      width: 45%;
+      border-radius: 10px;
+    }
+
+    .hero .text {
+      width: 50%;
+    }
+
+    /* Boxes Section */
+    .boxes {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px;
+      background: #fafafa;
+    }
+
+    .box {
+      width: 25%;
+      background: #fff;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    /* Contact Form */
+    .contact {
+      padding: 40px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      padding: 12px;
+      border: none;
+      background: #333;
+      color: #fff;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .footer-icons {
+      margin-bottom: 10px;
+    }
+
+    .footer-icons span {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      margin: 0 10px;
+      background: #555;
+      border-radius: 50%;
+      line-height: 40px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Logo</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="https://via.placeholder.com/400" alt="Image">
+    <div class="text">
+      <h2>Heading Text</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vel ligula nec nulla aliquet viverra.</p>
+    </div>
+  </section>
+
+  <!-- Boxes Section -->
+  <section class="boxes">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <h2>Contact Form</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-icons">
+      <span>F</span>
+      <span>T</span>
+      <span>I</span>
+    </div>
+    <p>&copy; 2025 Your Company. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
